@@ -1,0 +1,2 @@
+Welcome to the Online-Marketing-Make-Money-Magic wiki!
+I just want to reach out to my destiny helper and tell him I'm in sin and I want to be super rich in 2026. I don't want to be broke again. I deserve good things in life
